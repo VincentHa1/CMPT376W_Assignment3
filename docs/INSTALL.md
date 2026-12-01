@@ -19,7 +19,7 @@ First, take a CSV file from your logging system and put it in the project direct
 python loglens.py --file data/sample_logs.csv`
 ```
 
-For your own files, type `python loglens.py --file /Users/alex/Desktop/system-log.csv --level ERROR`. The resulting output is the counting record in a CSV log file. Example data can be found at [`data/sample_logs.csv`](https://github.com/VincentHa1/CMPT376W_Assignment3/blob/main/data/sample_logs.csv).
+For your own files, type `python loglens.py --file /Users/alex/Desktop/system-log.csv --level ERROR`. The output displays the counting record in a CSV log file. Example data can be found at [`data/sample_logs.csv`](https://github.com/VincentHa1/CMPT376W_Assignment3/blob/main/data/sample_logs.csv).
 
 ## Troubleshooting
 
